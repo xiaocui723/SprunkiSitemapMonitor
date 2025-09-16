@@ -1,0 +1,58 @@
+{
+    "sites": [
+        {
+            "domain": "sprunki.org",
+            "sitemap_url": "https://sprunki.org/sitemap.xml",
+            "excluded_paths": [
+                "/",
+                "/games",
+                "/online",
+                "/new-games",
+                "/hot-games",
+                "/blog",
+                "/about-us",
+                "/contact-us",
+                "/privacy-policy",
+                "/term-of-use",
+                "/copyright-infringement-notice-procedure",
+                "/tag"
+            ]
+        },
+        {
+            "domain": "incrediboxsprunki.org",
+            "sitemap_url": "https://incrediboxsprunki.io/sitemap.xml",
+            "excluded_paths": [
+                "/",
+                "/games",
+                "/new-games",
+                "/hot-games",
+                "/online",
+                "/term-of-use",
+                "/privacy-policy",
+                "/contact-us",
+                "/copyright-infringement-notice-procedure",
+                "/about-us",
+                "/blog",
+                "/tag"
+            ]
+        },
+        {
+            "domain": "incrediboxsprunki.com",
+            "sitemap_url": "https://incrediboxsprunki.com/sitemap.xml",
+            "excluded_paths": [
+                "/",
+                "/games",
+                "/new-games",
+                "/hot-games",
+                "/online",
+                "/term-of-use",
+                "/privacy-policy",
+                "/contact-us",
+                "/copyright-infringement-notice-procedure",
+                "/about-us",
+                "/blog",
+                "/tag"
+            ]
+        }
+    ]
+}
